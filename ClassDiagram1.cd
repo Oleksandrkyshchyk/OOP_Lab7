@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="OOP_Lab7_Test.CharacterManagerTests">
+    <Position X="6" Y="0.5" Width="2.75" />
+    <TypeIdentifier>
+      <HashCode>AAAgABAAKACQAAgCAABAQAAEAAQACgAAAAIEAQIAAAQ=</HashCode>
+      <FileName>CharacterManagerTests.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="OOP_Lab7_Test.GameCharacterTests">
+    <Position X="3.25" Y="0.5" Width="2.75" />
+    <TypeIdentifier>
+      <HashCode>CBABUAFQWwAJEGAAADABAAMRAQEwAgJUAAgKAEABABA=</HashCode>
+      <FileName>GameCharacterTests.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
